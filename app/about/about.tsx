@@ -49,7 +49,11 @@ export function About({ message }: { message: string }) {
               </div>
 
               <div className="about-text-container lg:max-w-4/5">
-                <p>When I'm not at my computer, I love taking nature photography, practicing yoga, and baking bread from scratch! </p>
+                <p>When I'm not at my computer, I love taking nature photography, practicing yoga, and baking bread from scratch!</p>
+              </div>
+
+              <div className="about-text-container lg:max-w-4/5">
+                <p>Currently, I'm searching for work in the Greater Toronto Area! If you're looking for a new developer to join your team, <a href="mailto:violetmaydev@gmail.com" className="inline-link">send me an email</a> at violetmaydev@gmail.com!</p>
               </div>
 
               
