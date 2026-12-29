@@ -47,18 +47,18 @@ export function Projects({ message }: { message: string }) {
               <div className="cards grid">
 
                 <div className="project-card">
-                  <a href="https://github.com/MsVioletMay" className="project-title" target="blank">violetmay.dev</a>
+                  <a href="https://github.com/MsVioletMay/violet-may-dot-dev" className="project-title" target="blank">violetmay.dev</a>
                   <p className="text-sm project-description">The website you're visiting right now!</p>
                   <div className="card-links items-center flex mt-4 space-x-4">
-                    <a href="https://github.com/MsVioletMay" className="project-button flex text-base" target="blank">Source</a>
+                    <a href="https://github.com/MsVioletMay/violet-may-dot-dev" className="project-button flex text-base" target="blank">Source</a>
                   </div>
                 </div>
 
                 <div className="project-card">
-                  <a href="https://github.com/MsVioletMay" className="project-title" target="blank">Keyboard Chords</a>
+                  <a href="https://github.com/MsVioletMay/keyboard-chords-online" className="project-title" target="blank">Keyboard Chords</a>
                   <p className="text-sm project-description">Browser-based piano chord visualizer</p>
                   <div className="card-links items-center flex mt-4 space-x-4">
-                    <a href="https://github.com/MsVioletMay" className="project-button flex text-base" target="blank">Source</a>
+                    <a href="https://github.com/MsVioletMay/keyboard-chords-online" className="project-button flex text-base" target="blank">Source</a>
                     <a href="https://keyboardchords.online" className="project-button flex text-base" target="blank">Demo</a>
                   </div>
                 </div>
